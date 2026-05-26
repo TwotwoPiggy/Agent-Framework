@@ -1,0 +1,6 @@
+{
+  "project_name": "AgentBox Framework",
+  "language": "C#",
+  "framework": ".NET 10.0",
+  "description": "Personal AI Agent quick-start development toolkit on top of Microsoft Agent Framework."
+}

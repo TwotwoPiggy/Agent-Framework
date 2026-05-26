@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/samples/" />
+  <Folder Name="/samples/01-hello-deepseek/">
+    <Project Path="samples/01-hello-deepseek/HelloDeepSeek.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/AgentBox.SDK/AgentBox.SDK.csproj" />
+  </Folder>
+</Solution>
